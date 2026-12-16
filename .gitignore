@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+.build/
+DerivedData/
+*.xcarchive
+*.app
+*.dSYM
+
+# Xcode user-specific state
+*.xcuserdata/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
